@@ -1,16 +1,64 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Pouyan Ashori</h1>
 
-<!--
-**ashoripouyan8-web/ashoripouyan8-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+AI Developer | Machine Learning | Web Development
+</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  Building intelligent applications and creative digital experiences.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👨‍💻 About Me
+
+I'm Pouyan Ashori, a developer interested in Artificial Intelligence,
+Machine Learning, and Web Development.
+
+I enjoy building practical projects, solving problems through code,
+and exploring new technologies.
+
+- 🤖 Interested in Artificial Intelligence
+- 🧠 Working with Machine Learning
+- 🌐 Web Development
+- 🐍 Python Developer
+- 🚀 Continuously learning and building new projects
+
+---
+
+## 🛠️ Technical Skills
+
+- Python
+- HTML
+- CSS
+- JavaScript
+- Pandas
+- Scikit-learn
+- LightGBM
+- Random Forest
+- Git & GitHub
+
+---
+
+## 📂 Areas of Work
+
+- Machine Learning
+- Artificial Intelligence
+- Web Development
+- Data Analysis
+- Predictive Modeling
+
+---
+
+## 🎯 Current Goals
+
+- Improving my Machine Learning skills
+- Learning Deep Learning
+- Building practical AI projects
+- Developing professional web applications
+
+---
+
+## 📫 Contact
+
+GitHub: https://github.com/ashoripouyan8-web
